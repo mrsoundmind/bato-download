@@ -9,6 +9,8 @@
   <a href="https://github.com/mrsoundmind/bato-download/releases/latest/download/Bato-0.1.0-mac.dmg"><img alt="Download for Mac" src="https://img.shields.io/badge/Download_for_Mac-Apple_silicon-007aff?style=for-the-badge&logo=apple&logoColor=white" height="44"></a>
   &nbsp;
   <a href="https://github.com/mrsoundmind/bato-download/releases/latest/download/Bato_0.1.0_x64-setup.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download_for_Windows-10_and_11-007aff?style=for-the-badge&logo=windows&logoColor=white" height="44"></a>
+  &nbsp;
+  <a href="https://github.com/mrsoundmind/bato-download/releases/latest/download/Bato-linux-amd64.deb"><img alt="Download for Linux" src="https://img.shields.io/badge/Download_for_Linux-x86__64-007aff?style=for-the-badge&logo=linux&logoColor=white" height="44"></a>
 </p>
 
 <p align="center">
@@ -41,8 +43,11 @@ Bato is a team of AI specialists for a small business. It does three things, in 
 |---|---|
 | **Mac** with Apple silicon (M1 or newer) | [**Bato-0.1.0-mac.dmg**](https://github.com/mrsoundmind/bato-download/releases/latest/download/Bato-0.1.0-mac.dmg) |
 | **Windows** 10 or 11, 64-bit | [**Bato_0.1.0_x64-setup.exe**](https://github.com/mrsoundmind/bato-download/releases/latest/download/Bato_0.1.0_x64-setup.exe) |
+| **Linux** x86_64 (Ubuntu 22.04 or newer) | [**Bato-linux-amd64.deb**](https://github.com/mrsoundmind/bato-download/releases/latest/download/Bato-linux-amd64.deb) |
 
-Intel Macs are not supported yet. Every version is on the [Releases page](https://github.com/mrsoundmind/bato-download/releases).
+Intel Macs are not supported yet. Every version is on the [Releases page](https://github.com/mrsoundmind/bato-download/releases). The file names stay the same from version to version, so these links always give the newest one.
+
+> **Early version (0.1.1).** Bato checks every figure it writes against your facts, but it can still slip one in. Before you send or publish anything, read every number, date and claim and check it against what you know.
 
 ### 2. Install
 
@@ -63,6 +68,11 @@ Intel Macs are not supported yet. Every version is on the [Releases page](https:
 2. The installer is not code-signed yet, so Windows SmartScreen may show a blue box. Choose **More info**, then **Run anyway**.
 3. Follow the installer, then open Bato from the Start menu.
 
+**Linux**
+
+1. Install the .deb with `sudo apt install ./Bato-linux-amd64.deb` and open Bato from your apps.
+2. The app window needs WebKitGTK 4.1, which Ubuntu 22.04 and newer already have.
+
 ### 3. Connect your coding subscription
 
 Bato writes through a coding subscription on the same computer, so there is no API key to pay for. Claude Code works best; OpenAI Codex and Gemini CLI are in beta. Install [Claude Code](https://docs.claude.com/en/docs/claude-code/setup), run `claude` once in a terminal and sign in. Bato finds it on its own.
@@ -71,7 +81,7 @@ Bato writes through a coding subscription on the same computer, so there is no A
 
 Bato starts its own database the first time, which takes a few seconds. A short welcome story and a guided tour of Home follow. Tell Bato about your business (a website or a few lines), and the team gets to work.
 
-Your data lives in `~/Library/Application Support/app.bato.desktop/` on a Mac and `%APPDATA%\app.bato.desktop\` on Windows. Updating Bato backs the database up first.
+Your data lives in `~/Library/Application Support/app.bato.desktop/` on a Mac, `%APPDATA%\app.bato.desktop\` on Windows and `~/.local/share/app.bato.desktop/` on Linux. Updating Bato backs the database up first.
 
 ## A look inside
 
@@ -97,7 +107,7 @@ Your data lives in `~/Library/Application Support/app.bato.desktop/` on a Mac an
 
 ## Help
 
-Something not working? [Open an issue](https://github.com/mrsoundmind/bato-download/issues) with what you did and what you saw. On a Mac the log is at `~/Library/Logs/app.bato.desktop/bato.log`; on Windows at `%LOCALAPPDATA%\app.bato.desktop\logs\bato.log`.
+Something not working? [Open an issue](https://github.com/mrsoundmind/bato-download/issues) with what you did and what you saw. On a Mac the log is at `~/Library/Logs/app.bato.desktop/bato.log`; on Windows at `%LOCALAPPDATA%\app.bato.desktop\logs\bato.log`; on Linux at `~/.local/share/app.bato.desktop/logs/bato.log`.
 
 ---
 
