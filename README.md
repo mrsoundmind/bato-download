@@ -47,7 +47,7 @@ Bato is a team of AI specialists for a small business. It does three things, in 
 
 Intel Macs are not supported yet. Every version is on the [Releases page](https://github.com/mrsoundmind/bato-download/releases). The file names stay the same from version to version, so these links always give the newest one.
 
-> **Early version (0.1.3).** Bato checks every figure it writes against your facts, and before you approve a draft it lists the lines it could not match to them. It can still miss one. Before you send or publish anything, read every number, date and claim and check it against what you know.
+> **Early version (0.1.4).** Bato checks every figure it writes against your facts, and before you approve a draft it lists the lines it could not match to them. It can still miss one. Before you send or publish anything, read every number, date and claim and check it against what you know.
 
 ### 2. Install
 
